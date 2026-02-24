@@ -1,0 +1,69 @@
+<div class="book-list-container">
+  <h1>Gestion de Bibliothèque</h1>
+  
+  <!-- Recherche avec Two-way Binding -->
+  <div class="search-section">
+    <label for="search">Rechercher un livre :</label>
+    <input 
+      type="text" 
+      id="search"
+      [(ngModel)]="searchTerm" 
+      placeholder="Entrez le titre du livre"
+      class="search-input"
+    />
+    
+    <!-- Interpolation - Compteur de caractères -->
+    <p class="character-count">Caractères saisis : {{ characterCount }}</p>
+    
+    <!-- Property Binding - Bouton désactivé si input vide -->
+    <button 
+      [disabled]="searchTerm.length === 0"
+      (click)="searchBooks()"
+      class="search-button"
+    >
+      Rechercher
+    </button>
+  </div>
+
+  <!-- Async Pipe pour charger les livres depuis l'API -->
+  <ng-container *ngIf="books$ | async as books">
+    <!-- Statistiques -->
+    <div class="stats">
+      <p><strong>Total de livres :</strong> {{ books.length }}</p>
+      <p><strong>Livres disponibles :</strong> {{ countAvailable(books) }}</p>
+    </div>
+
+    <!-- Liste des livres -->
+    <div class="books-grid">
+      <div *ngFor="let book of books" class="book-card">
+        <h3>{{ book.title }}</h3>
+        <p><strong>Auteur :</strong> {{ book.author }}</p>
+        <p><strong>Année :</strong> {{ book.publishedYear }}</p>
+        <p><strong>Catégorie :</strong> {{ book.category }}</p>
+        <p *ngIf="book.rating"><strong>Note :</strong> {{ book.rating }}/5</p>
+        
+        <div class="availability">
+          <span 
+            [class.available]="book.available" 
+            [class.unavailable]="!book.available"
+          >
+            {{ book.available ? '✓ Disponible' : '✗ Indisponible' }}
+          </span>
+        </div>
+        
+        <!-- Event Binding - Toggle disponibilité -->
+        <button 
+          (click)="toggleAvailability(book)"
+          class="toggle-button"
+        >
+          Toggle disponibilité
+        </button>
+      </div>
+    </div>
+  </ng-container>
+  
+  <!-- Message de chargement -->
+  <div *ngIf="!(books$ | async)" class="loading">
+    <p>Chargement des livres...</p>
+  </div>
+</div>

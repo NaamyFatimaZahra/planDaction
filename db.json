@@ -1,0 +1,124 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "available": true,
+      "category": "Programming",
+      "publishedYear": 2008,
+      "isbn": "978-0132350884",
+      "rating": 4.7
+    },
+    {
+      "id": 2,
+      "title": "The Pragmatic Programmer",
+      "author": "Andy Hunt",
+      "available": true,
+      "category": "Programming",
+      "publishedYear": 1999,
+      "isbn": "978-0201616224",
+      "rating": 4.5
+    },
+    {
+      "id": 3,
+      "title": "Design Patterns",
+      "author": "Gang of Four",
+      "available": false,
+      "category": "Programming",
+      "publishedYear": 1994,
+      "isbn": "978-0201633612",
+      "rating": 4.6
+    },
+    {
+      "id": 4,
+      "title": "JavaScript: The Good Parts",
+      "author": "Douglas Crockford",
+      "available": true,
+      "category": "Programming",
+      "publishedYear": 2008,
+      "isbn": "978-0596517748",
+      "rating": 4.3
+    },
+    {
+      "id": 5,
+      "title": "Refactoring",
+      "author": "Martin Fowler",
+      "available": false,
+      "category": "Programming",
+      "publishedYear": 1999,
+      "isbn": "978-0201485677",
+      "rating": 4.4
+    },
+    {
+      "id": 6,
+      "title": "Introduction to Algorithms",
+      "author": "Thomas H. Cormen",
+      "available": true,
+      "category": "Computer Science",
+      "publishedYear": 2009,
+      "isbn": "978-0262033848",
+      "rating": 4.5
+    },
+    {
+      "id": 7,
+      "title": "You Don't Know JS",
+      "author": "Kyle Simpson",
+      "available": true,
+      "category": "Programming",
+      "publishedYear": 2014,
+      "isbn": "978-1491950357",
+      "rating": 4.6
+    },
+    {
+      "id": 8,
+      "title": "The Clean Coder",
+      "author": "Robert C. Martin",
+      "available": false,
+      "category": "Professional Development",
+      "publishedYear": 2011,
+      "isbn": "978-0137081073",
+      "rating": 4.4
+    },
+    {
+      "id": 9,
+      "title": "Code Complete",
+      "author": "Steve McConnell",
+      "available": true,
+      "category": "Programming",
+      "publishedYear": 2004,
+      "isbn": "978-0735619678",
+      "rating": 4.5
+    },
+    {
+      "id": 10,
+      "title": "Cracking the Coding Interview",
+      "author": "Gayle Laakmann McDowell",
+      "available": true,
+      "category": "Interview Preparation",
+      "publishedYear": 2015,
+      "isbn": "978-0984782857",
+      "rating": 4.6
+    },
+    {
+      "id": 11,
+      "title": "Head First Design Patterns",
+      "author": "Eric Freeman",
+      "available": false,
+      "category": "Programming",
+      "publishedYear": 2004,
+      "isbn": "978-0596007126",
+      "rating": 4.4
+    },
+    {
+      "id": 12,
+      "title": "Eloquent JavaScript",
+      "author": "Marijn Haverbeke",
+      "available": true,
+      "category": "Programming",
+      "publishedYear": 2018,
+      "isbn": "978-1593279509",
+      "rating": 4.2
+    }
+  ]
+}
